@@ -59,6 +59,10 @@
         <b>React Native</b>
       </td>
       <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="55" height="55" alt="Tailwind CSS" /><br/>
+        <b>Tailwind CSS</b>
+      </td>
+      <td align="center" width="110">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="55" height="55" alt="Flutter" /><br/>
         <b>Flutter</b>
       </td>
@@ -88,6 +92,14 @@
       <td align="center" width="110">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" width="55" height="55" alt="Unity" /><br/>
         <b>Unity</b>
+      </td>
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55" height="55" alt="Python" /><br/>
+        <b>Python</b>
+      </td>
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="55" height="55" alt="TypeScript" /><br/>
+        <b>TypeScript</b>
       </td>
     </tr>
   </table>
@@ -120,6 +132,10 @@
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="55" height="55" alt="MongoDB" /><br/>
         <b>MongoDB</b>
       </td>
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="55" height="55" alt="Redis" /><br/>
+        <b>Redis</b>
+      </td>
     </tr>
   </table>
 </div>
@@ -143,6 +159,41 @@
         <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=000" height="40" alt="Render" /><br/>
         <b>Render</b>
       </td>
+      <td align="center" width="130">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" width="55" height="55" alt="AWS" /><br/>
+        <b>AWS</b>
+      </td>
+      <td align="center" width="130">
+        <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge" height="40" alt="Oracle Cloud" /><br/>
+        <b>Oracle Cloud</b>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+### 🔄 DevOps & CI/CD
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" alt="Docker" /><br/>
+        <b>Docker</b>
+      </td>
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="55" height="55" alt="GitHub Actions" /><br/>
+        <b>GitHub Actions</b>
+      </td>
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" width="55" height="55" alt="Ubuntu" /><br/>
+        <b>Ubuntu</b>
+      </td>
+      <td align="center" width="130">
+        <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" height="40" alt="Caddy" /><br/>
+        <b>Caddy</b>
+      </td>
     </tr>
   </table>
 </div>
@@ -151,7 +202,39 @@
 
 ### 🤖 AI & Integrations
 
-> *(Coming soon — will be updated!)*
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="130">
+        <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white" height="40" alt="Google MediaPipe" /><br/>
+        <b>Google MediaPipe</b>
+      </td>
+      <td align="center" width="130">
+        <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="40" alt="Hugging Face" /><br/>
+        <b>Hugging Face</b>
+      </td>
+      <td align="center" width="130">
+        <img src="https://img.shields.io/badge/Tesseract-4B5563?style=for-the-badge" height="40" alt="Tesseract OCR" /><br/>
+        <b>Tesseract OCR</b>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="130">
+        <img src="https://img.shields.io/badge/Lemon_Squeezy-FFC233?style=for-the-badge&logo=lemonsqueezy&logoColor=black" height="40" alt="Lemon Squeezy" /><br/>
+        <b>Lemon Squeezy</b>
+      </td>
+      <td align="center" width="130">
+        <img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=for-the-badge&logo=google&logoColor=white" height="40" alt="Google OAuth" /><br/>
+        <b>Google OAuth</b>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
